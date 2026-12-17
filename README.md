@@ -11,7 +11,7 @@ categorised messages, and the community's admins decide who sees what.
 
 After October 7th the Kibbutz Kissufim community was evacuated to a Dead Sea
 hotel, and every important notice drowned in WhatsApp groups. This app was
-built in 2024 by a volunteer team (with two senior developers and a product
+built in 2023–24 by a volunteer team (with two senior developers and a product
 manager from the AppleSeeds / Tapuach nonprofit accompanying it) to turn that
 stream into browsable categories. It ran as a pilot and was not taken to
 production.
@@ -88,7 +88,7 @@ Useful scripts:
 
 ## Credits
 
-Built in 2024 by Amir Gilboa (full-stack), Dafna Bashan and Samir Khoury, with
+Built in 2023–24 by Amir Gilboa (full-stack), Dafna Bashan and Samir Khoury, with
 the AppleSeeds (Tapuach) nonprofit. Rebuilt and hardened in 2026 by Amir Gilboa.
 
 © Amir Gilboa
